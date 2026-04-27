@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Worksheet>
+<Version major="18" minor="1"/>
+<Label-Scheme value="2" prefix=""/>
+<View-Properties presentation="false" autoexpanding_sections="true"><Zoom percentage="150"/>
+</View-Properties>
+<MapleNet-Properties elisiondigitsbefore="100" labelling="true" indentamount="4" elisiontermsthreshold="10000" ansi="false" errorbreak="1" useclientjvm="true" echo="1" imaginaryunit="I" labelwidth="20" unitattributes="&quot;fontweight&quot; = &quot;bold&quot;" contextmenusize="automatic" plotdriver="opengl" elisiondigitsafter="100" plotoutput="terminal" helpbrowser="standard" rtablesize="10" elisiontermsbefore="100" elisiondigitsthreshold="10000" typesetting="standard" plotdevice="inline" verboseproc="1" showassumed="1" quiet="false" errorcursor="false" longdelim="true" plotoptions="" elisiontermsafter="100" screenwidth="79" preplot="" prettyprint="3" displayprecision="-1" screenpixelheight="768" warnlevel="3" screenheight="25" latexwidth="8.0" postplot="" prompt="&gt; " ShowLabels="true"/>
+<Styles>
+<Font name="Annotation Text" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Ordered List 1" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Ordered List 2" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Ordered List 3" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Ordered List 4" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Help Maple Name" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[104,64,92]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Ordered List 5" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="2D Math Bold" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="2D Math Italic" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="true" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Help Menus" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Annotation Title" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="18" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Fixed Width" background="[255,255,255]" bold="false" executable="false" family="Monospaced" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="10" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Help Normal" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Plot Text" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="8" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Text Output" background="[255,255,255]" bold="false" executable="false" family="Monospaced" foreground="[0,0,255]" italic="false" opaque="false" readonly="true" size="10" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Help Nonterminal" background="[255,255,255]" bold="true" executable="false" family="Monospaced" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Help Heading" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="14" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Help Italic" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="true" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="2D Math Italic Small201203" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="true" opaque="false" readonly="false" size="1" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Help Variable" background="[255,255,255]" bold="false" executable="false" family="Monospaced" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Help Italic Bold" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="true" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Default" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Help Underlined Italic" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="true" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="true" placeholder="false"/>
+<Font name="Dash Item" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Maple Input" background="[255,255,255]" bold="true" executable="true" family="Monospaced" foreground="[255,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="2D Output" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,255]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="HyperlinkError" background="[255,255,255]" bold="false" executable="false" family="Courier New" foreground="[255,0,255]" italic="false" opaque="false" readonly="true" size="12" subscript="false" superscript="false" underline="true" placeholder="false"/>
+<Font name="2D Math Bold Small" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="1" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="2D Math Small" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="1" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Page Number" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Output Labels" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="8" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Bullet Item" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Plot Title" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="10" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Help Emphasized" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="true" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="2D Math Symbol 2" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Maple Comment" background="[255,255,255]" bold="true" executable="false" family="Monospaced" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="2D Math Italic Small201203204" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="true" opaque="false" readonly="false" size="1" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Author" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Warning" background="[255,255,255]" bold="false" executable="false" family="Monospaced" foreground="[0,0,255]" italic="false" opaque="false" readonly="true" size="10" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="2D Math Italic Small202" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="true" opaque="false" readonly="false" size="1" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Caption Reference" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="2D Math Italic Small201" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="true" opaque="false" readonly="false" size="1" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Maple Input Placeholder" background="[255,255,255]" bold="true" executable="true" family="Monospaced" foreground="[200,0,200]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Code" background="[255,255,255]" bold="false" executable="false" family="Courier New" foreground="[255,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Maple Plot" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Line Printed Output" background="[255,255,255]" bold="false" executable="false" family="Monospaced" foreground="[0,0,255]" italic="false" opaque="false" readonly="true" size="10" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Diagnostic" background="[255,255,255]" bold="false" executable="false" family="Monospaced" foreground="[64,128,64]" italic="false" opaque="false" readonly="true" size="10" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Help" background="[255,255,255]" bold="false" executable="false" family="Monospaced" foreground="[0,0,255]" italic="false" opaque="false" readonly="true" size="9" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="2D Inert Output" background="[255,255,255]" bold="false" executable="true" family="Times New Roman" foreground="[144,144,144]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Normal" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="2D Math Italic Small" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="true" opaque="false" readonly="false" size="1" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="2D Comment" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Help Underlined Bold" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="true" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Copyright" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="10" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Hyperlink" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,128,128]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="true" placeholder="false"/>
+<Font name="Help Underlined" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="true" placeholder="false"/>
+<Font name="Maple Output" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Prompt" background="[255,255,255]" bold="true" executable="false" family="Monospaced" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="2D Math" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="2D Input" background="[255,255,255]" bold="false" executable="true" family="Times New Roman" foreground="[255,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Header and Footer" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="10" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Title" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="18" subscript="false" superscript="false" underline="true" placeholder="false"/>
+<Font name="Error" background="[255,255,255]" bold="false" executable="false" family="Monospaced" foreground="[255,0,255]" italic="false" opaque="false" readonly="true" size="10" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Heading 1" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="18" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="2D Math Italic Small202204" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="true" opaque="false" readonly="false" size="1" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Text" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Help Notes" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Help Bold" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Equation Label" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Heading 4" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="true" opaque="false" readonly="false" size="10" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="LaTeX" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Heading 3" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="true" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="HyperlinkWarning" background="[255,255,255]" bold="false" executable="false" family="Courier New" foreground="[0,0,255]" italic="false" opaque="false" readonly="true" size="12" subscript="false" superscript="false" underline="true" placeholder="false"/>
+<Font name="Heading 2" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="14" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Popup" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,128,128]" italic="true" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="true" placeholder="false"/>
+<Font name="Atomic Variable" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[175,0,175]" italic="true" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Dictionary Hyperlink" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[147,0,15]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="true" placeholder="false"/>
+<Font name="Caption Text" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Left Justified Maple Output" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="List Item" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Help Fixed" background="[255,255,255]" bold="false" executable="false" family="Monospaced" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="10" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Layout name="Ordered List 1" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="3" spacebelow="3" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Ordered List 2" alignment="left" bullet="none" firstindent="0" leftmargin="36" rightmargin="0" linespacing="0.0" spaceabove="3" spacebelow="3" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Ordered List 3" alignment="left" bullet="none" firstindent="0" leftmargin="72" rightmargin="0" linespacing="0.0" spaceabove="3" spacebelow="3" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Ordered List 4" alignment="left" bullet="none" firstindent="0" leftmargin="108" rightmargin="0" linespacing="0.0" spaceabove="3" spacebelow="3" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Ordered List 5" alignment="left" bullet="none" firstindent="0" leftmargin="144" rightmargin="0" linespacing="0.0" spaceabove="3" spacebelow="3" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Author" alignment="centred" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="8" spacebelow="8" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Warning" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Annotation Title" alignment="centred" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="12" spacebelow="12" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Fixed Width" alignment="centred" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Maple Plot" alignment="centred" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Line Printed Output" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Help" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Text Output" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Diagnostic" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Normal" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Maple Output" alignment="centred" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Dash Item" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="3" spacebelow="3" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="HyperlinkError" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Error" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Title" alignment="centred" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="12" spacebelow="12" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Heading 1" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="8" spacebelow="4" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Bullet Item" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="3" spacebelow="3" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Heading 4" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Heading 3" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Heading 2" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="8" spacebelow="2" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="HyperlinkWarning" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Left Justified Maple Output" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="List Item" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="3" spacebelow="3" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Pencil-style name="Pencil 5" pen-color="[255,0,0]" pen-height="5.0" pen-width="5.0" pen-opacity="1.0"/>
+<Pencil-style name="Pencil 4" pen-color="[0,0,255]" pen-height="3.0" pen-width="3.0" pen-opacity="1.0"/>
+<Pencil-style name="Pencil 3" pen-color="[0,0,0]" pen-height="3.0" pen-width="3.0" pen-opacity="1.0"/>
+<Pencil-style name="Pencil 2" pen-color="[0,0,255]" pen-height="1.0" pen-width="1.0" pen-opacity="1.0"/>
+<Pencil-style name="Pencil 1" pen-color="[0,0,0]" pen-height="1.0" pen-width="1.0" pen-opacity="1.0"/>
+<Highlighter-style name="Highlighter 2" pen-color="[255,204,0]" pen-height="14.0" pen-width="14.0" pen-opacity="0.8"/>
+<Highlighter-style name="Highlighter 1" pen-color="[255,153,255]" pen-height="12.0" pen-width="8.0" pen-opacity="0.8"/>
+<Highlighter-style name="Highlighter 4" pen-color="[0,255,255]" pen-height="32.0" pen-width="32.0" pen-opacity="0.8"/>
+<Highlighter-style name="Highlighter 3" pen-color="[51,255,0]" pen-height="24.0" pen-width="24.0" pen-opacity="0.8"/>
+<Highlighter-style name="Highlighter 5" pen-color="[255,255,0]" pen-height="48.0" pen-width="48.0" pen-opacity="0.8"/>
+</Styles>
+<Footer left-content="" center-content="" right-content="&amp;[Page]" left-image-scale-width="100" center-image-scale-width="100" right-image-scale-width="100" left-image-scale-height="100" center-image-scale-height="100" right-image-scale-height="100" date-format="2" selected-index="0" first-number="1" first-numbered-page="1"/>
+<Task-table>
+    <Task-category name="&lt;default&gt;"/>
+</Task-table>
+<Task/>
+<Group labelreference="L2" drawlabel="true">
+<Input>
+<Text-field prompt="&gt; " style="Maple Input" layout="Normal">read &quot;cidn.mpl&quot;;</Text-field>
+</Input>
+</Group>
+<Group labelreference="L3" drawlabel="true">
+<Input>
+<Text-field prompt="&gt; " style="Maple Input" layout="Normal">f := cidn(6, x);</Text-field>
+</Input>
+<Output>
+<Text-field style="2D Output" layout="Maple Output"><Equation executable="false" style="2D Output" display="LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYnLUkjbWlHRiQ2JVEiZkYnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JI21vR0YkNi1RIzo9RicvRjNRJ25vcm1hbEYnLyUmZmVuY2VHUSZmYWxzZUYnLyUqc2VwYXJhdG9yR0Y9LyUpc3RyZXRjaHlHRj0vJSpzeW1tZXRyaWNHRj0vJShsYXJnZW9wR0Y9LyUubW92YWJsZWxpbWl0c0dGPS8lJ2FjY2VudEdGPS8lJ2xzcGFjZUdRLDAuMjc3Nzc3OGVtRicvJSdyc3BhY2VHRkwtRiM2LC1GIzYnLUkmbWZyYWNHRiQ2KC1JI21uR0YkNiRRIjFGJ0Y5LUZXNiRRIzEyRidGOS8lLmxpbmV0aGlja25lc3NHRlkvJStkZW5vbWFsaWduR1EnY2VudGVyRicvJSludW1hbGlnbkdGW28vJSliZXZlbGxlZEdGPS1GNjYtUTEmSW52aXNpYmxlVGltZXM7RidGOUY7Rj5GQEZCRkRGRkZIL0ZLUSYwLjBlbUYnL0ZORmRvLUYjNiQtSShtc3Vic3VwR0YkNictRiw2JVEieEYnRi9GMi1GIzYlRlYvJStmb3JlZ3JvdW5kR1EoWzAsMCwwXUYnRjktRlc2JFEiNkYnRjkvJTFzdXBlcnNjcmlwdHNoaWZ0R1EiMEYnLyUvc3Vic2NyaXB0c2hpZnRHRmhwRjlGYHBGOS1GNjYtUSIrRidGOUY7Rj5GQEZCRkRGRkZIL0ZLUSwwLjIyMjIyMjJlbUYnL0ZORl9xLUYjNictRlQ2KEZWLUZXNiRRIjNGJ0Y5RmduRmluRlxvRl5vRmBvLUYjNiQtRmlvNidGW3AtRiM2JS1GVzYkUSIyRidGOUZgcEY5RmVxRmZwRmlwRjlGYHBGOUZbcS1GIzYnLUZUNihGVkZjcEZnbkZpbkZcb0Zeb0Zgby1GIzYkLUZpbzYnRltwLUYjNiVGZXFGYHBGOUZeckZmcEZpcEY5RmBwRjlGW3EtRiM2J0ZjckZgby1GIzYkLUklbXN1YkdGJDYlRltwLUYjNiVGY3BGYHBGOUZpcEY5RmBwRjlGW3EtRiM2Jy1GVDYoRlYtRlc2JFEiNEYnRjlGZ25GaW5GXG9GXm9GYG8tRiM2Ji1GaW82J0ZbcEZecEZeckZmcEZpcEZgby1GaW82J0ZbcEZcckZeckZmcEZpcEY5RmBwRjlGOUZgcEY5">LCwqJCZJInhHNiI2IyIiIiIiJyNGKCIjNyokJkYlNiMiIiMiIiQjRihGMCokJkYlNiNGMEYvI0YoRikmRiU2I0YpRjUqJkYkRi9GLUYvI0YoIiIl</Equation></Text-field>
+</Output>
+</Group>
+<Group labelreference="L4" drawlabel="true">
+<Input>
+<Text-field prompt="&gt; " style="Maple Input" layout="Normal">f := unapply(f, seq(x[i], i = 1..6));</Text-field>
+</Input>
+<Output>
+<Text-field style="2D Output" layout="Maple Output"><Equation executable="false" style="2D Output" display="LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYnLUkjbWlHRiQ2JVEiZkYnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JI21vR0YkNi1RIzo9RicvRjNRJ25vcm1hbEYnLyUmZmVuY2VHUSZmYWxzZUYnLyUqc2VwYXJhdG9yR0Y9LyUpc3RyZXRjaHlHRj0vJSpzeW1tZXRyaWNHRj0vJShsYXJnZW9wR0Y9LyUubW92YWJsZWxpbWl0c0dGPS8lJ2FjY2VudEdGPS8lJ2xzcGFjZUdRLDAuMjc3Nzc3OGVtRicvJSdyc3BhY2VHRkwtRiM2Jy1JKG1mZW5jZWRHRiQ2JC1GIzYvLUYsNiVRJHhfMUYnRi9GMi1GNjYtUSIsRidGOUY7L0Y/RjFGQEZCRkRGRkZIL0ZLUSYwLjBlbUYnL0ZOUSwwLjMzMzMzMzNlbUYnLUYsNiVRJHhfMkYnRi9GMkZZLUYsNiVRJHhfM0YnRi9GMkZZLUYsNiVRJHhfNEYnRi9GMkZZLUYsNiVRJHhfNUYnRi9GMkZZLUYsNiVRJHhfNkYnRi9GMi8lK2ZvcmVncm91bmRHUShbMCwwLDBdRidGOUY5LUY2Ni1RKCYjODU5NDtGJ0Y5RjtGPkZARkJGREZGRkhGZ24vRk5GaG4tRiM2LC1GIzYnLUkmbWZyYWNHRiQ2KC1JI21uR0YkNiRRIjFGJ0Y5LUZpcDYkUSMxMkYnRjkvJS5saW5ldGhpY2tuZXNzR0ZbcS8lK2Rlbm9tYWxpZ25HUSdjZW50ZXJGJy8lKW51bWFsaWduR0ZjcS8lKWJldmVsbGVkR0Y9LUY2Ni1RMSZJbnZpc2libGVUaW1lcztGJ0Y5RjtGPkZARkJGREZGRkhGZ25GYHAtRiM2JC1JJW1zdXBHRiQ2JUZWLUZpcDYkUSI2RidGOS8lMXN1cGVyc2NyaXB0c2hpZnRHUSIwRidGOUZqb0Y5LUY2Ni1RIitGJ0Y5RjtGPkZARkJGREZGRkgvRktRLDAuMjIyMjIyMmVtRicvRk5GanItRiM2Jy1GZnA2KEZocC1GaXA2JFEiM0YnRjlGX3FGYXFGZHFGZnFGaHEtRiM2JC1GXnI2JUZbb0Zgc0ZjckY5RmpvRjlGZnItRiM2Jy1GZnA2KEZocEZgckZfcUZhcUZkcUZmcUZocS1GIzYkLUZecjYlRl5vLUZpcDYkUSIyRidGOUZjckY5RmpvRjlGZnItRiM2J0Zpc0ZocS1GIzYkRmdvRjlGam9GOUZmci1GIzYnLUZmcDYoRmhwLUZpcDYkUSI0RidGOUZfcUZhcUZkcUZmcUZocS1GIzYmLUZecjYlRlZGX3RGY3JGaHEtRl5yNiVGW29GX3RGY3JGOUZqb0Y5RjlGam9GOUZqb0Y5">Zio2KEkkeF8xRzYiSSR4XzJHRiVJJHhfM0dGJUkkeF80R0YlSSR4XzVHRiVJJHhfNkdGJUYlNiRJKW9wZXJhdG9yR0YlSSZhcnJvd0dGJUYlLCwqJDkkIiInIyIiIiIjNyokOSUiIiQjRjNGNyokOSYiIiMjRjNGMTkpRjwqJkYwRjtGNkY7I0YzIiIlRiVGJUYl</Equation></Text-field>
+</Output>
+</Group>
+<Group labelreference="L5" drawlabel="true">
+<Input>
+<Text-field prompt="&gt; " style="Maple Input" layout="Normal">f(2, 2, 2, 2, 2, 2);</Text-field>
+</Input>
+<Output>
+<Text-field style="2D Output" layout="Maple Output"><Equation executable="false" style="2D Output">IiM4</Equation></Text-field>
+</Output>
+</Group>
+<Group labelreference="L6" drawlabel="true">
+<Input>
+<Text-field prompt="&gt; " style="Maple Input" layout="Normal">simplify(f(B+G, B^2+G^2, B^3+G^3, B^4+G^4, B^5+G^5,</Text-field>
+</Input>
+<Input>
+<Text-field prompt="&gt; " style="Maple Input" alignment="left" firstindent="0" spacebelow="0" leftmargin="0" linespacing="0.0" initial="0" linebreak="space" rightmargin="0" bulletsuffix="" spaceabove="0" bullet="none" pagebreak-before="false">B^6+G^6));</Text-field>
+</Input>
+<Output>
+<Text-field style="2D Output" layout="Maple Output"><Equation executable="false" style="2D Output" display="LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYwLUYjNiQtSSVtc3VwR0YkNiUtSSNtaUdGJDYlUSJCRicvJSdpdGFsaWNHUSV0cnVlRicvJSxtYXRodmFyaWFudEdRJ2l0YWxpY0YnLUkjbW5HRiQ2JFEiNkYnL0Y4USdub3JtYWxGJy8lMXN1cGVyc2NyaXB0c2hpZnRHUSIwRidGPi1JI21vR0YkNi1RIitGJ0Y+LyUmZmVuY2VHUSZmYWxzZUYnLyUqc2VwYXJhdG9yR0ZJLyUpc3RyZXRjaHlHRkkvJSpzeW1tZXRyaWNHRkkvJShsYXJnZW9wR0ZJLyUubW92YWJsZWxpbWl0c0dGSS8lJ2FjY2VudEdGSS8lJ2xzcGFjZUdRLDAuMjIyMjIyMmVtRicvJSdyc3BhY2VHRlgtRiM2Ji1GLjYlRjAtRjs2JFEiNUYnRj5GQC1GRDYtUTEmSW52aXNpYmxlVGltZXM7RidGPkZHRkpGTEZORlBGUkZUL0ZXUSYwLjBlbUYnL0ZaRmBvLUYxNiVRIkdGJ0Y0RjdGPkZDLUYjNigtRjs2JFEiM0YnRj5GXG8tRi42JUYwLUY7NiRRIjRGJ0Y+RkBGXG8tRi42JUZiby1GOzYkUSIyRidGPkZARj5GQy1GIzYoRmdvRlxvLUYuNiVGMEZnb0ZARlxvLUYuNiVGYm9GZ29GQEY+RkMtRiM2KEZnb0Zcby1GLjYlRjBGYXBGQEZcby1GLjYlRmJvRlxwRkBGPkZDLUYjNiZGMEZcby1GLjYlRmJvRmluRkBGPkZDLUYjNiQtRi42JUZib0Y6RkBGPkY+">LDAqJEkiQkc2IiIiJyIiIiomRiQiIiZJIkdHRiVGJ0YnKiZGJCIiJUYqIiIjIiIkKiZGJEYuRipGLkYuKiZGJEYtRipGLEYuKiZGJEYnRipGKUYnKiRGKkYmRic=</Equation></Text-field>
+</Output>
+</Group>
+<Group labelreference="L7" drawlabel="true">
+<Input>
+<Text-field prompt="&gt; " style="Maple Input" layout="Normal">f(seq(3, i = 1..6));</Text-field>
+</Input>
+<Output>
+<Text-field style="2D Output" layout="Maple Output"><Equation executable="false" style="2D Output">IiMjKg==</Equation></Text-field>
+</Output>
+</Group>
+<Group labelreference="L8" drawlabel="true">
+<Input>
+<Text-field prompt="&gt; " style="Maple Input" layout="Normal">pinv := simplify(f(seq(B^i+G^i+R^i, i = 1..6)));</Text-field>
+</Input>
+<Output>
+<Text-field style="2D Output" layout="Maple Output"><Equation executable="false" style="2D Output" display="LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYnLUkjbWlHRiQ2JVElcGludkYnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JI21vR0YkNi1RIzo9RicvRjNRJ25vcm1hbEYnLyUmZmVuY2VHUSZmYWxzZUYnLyUqc2VwYXJhdG9yR0Y9LyUpc3RyZXRjaHlHRj0vJSpzeW1tZXRyaWNHRj0vJShsYXJnZW9wR0Y9LyUubW92YWJsZWxpbWl0c0dGPS8lJ2FjY2VudEdGPS8lJ2xzcGFjZUdRLDAuMjc3Nzc3OGVtRicvJSdyc3BhY2VHRkwtRiM2Wi1GIzYkLUklbXN1cEdGJDYlLUYsNiVRIkJGJ0YvRjItSSNtbkdGJDYkUSI2RidGOS8lMXN1cGVyc2NyaXB0c2hpZnRHUSIwRidGOS1GNjYtUSIrRidGOUY7Rj5GQEZCRkRGRkZIL0ZLUSwwLjIyMjIyMjJlbUYnL0ZORl5vLUYjNiYtRlQ2JUZWLUZaNiRRIjVGJ0Y5RmduLUY2Ni1RMSZJbnZpc2libGVUaW1lcztGJ0Y5RjtGPkZARkJGREZGRkgvRktRJjAuMGVtRicvRk5GW3AtRiw2JVEiR0YnRi9GMkY5RmpuLUYjNiZGYm9GZ28tRiw2JVEiUkYnRi9GMkY5RmpuLUYjNigtRlo2JFEiM0YnRjlGZ28tRlQ2JUZWLUZaNiRRIjRGJ0Y5RmduRmdvLUZUNiVGXXAtRlo2JFEiMkYnRjlGZ25GOUZqbi1GIzYqRmdwRmdvRmpwRmdvRl1wRmdvRmJwRjlGam4tRiM2KEZncEZnb0ZqcEZnby1GVDYlRmJwRmFxRmduRjlGam4tRiM2KEZncEZnby1GVDYlRlZGZ3BGZ25GZ28tRlQ2JUZdcEZncEZnbkY5RmpuLUYjNipGWUZnb0ZcckZnb0ZfcUZnb0ZicEY5RmpuLUYjNipGWUZnb0ZcckZnb0ZdcEZnb0ZocUY5RmpuLUYjNihGZ3BGZ29GXHJGZ28tRlQ2JUZicEZncEZnbkY5RmpuLUYjNihGZ3BGZ28tRlQ2JUZWRmFxRmduRmdvLUZUNiVGXXBGXHFGZ25GOUZqbi1GIzYqRllGZ29GanJGZ29GXnJGZ29GYnBGOUZqbi1GIzYqLUZaNiRRIzExRidGOUZnb0ZqckZnb0ZfcUZnb0ZocUY5RmpuLUYjNipGWUZnb0ZqckZnb0ZdcEZnb0ZmckY5RmpuLUYjNihGZ3BGZ29GanJGZ28tRlQ2JUZicEZccUZnbkY5RmpuLUYjNiZGVkZnby1GVDYlRl1wRmRvRmduRjlGam4tRiM2KkZncEZnb0ZWRmdvRlxzRmdvRmJwRjlGam4tRiM2KkZZRmdvRlZGZ29GXnJGZ29GaHFGOUZqbi1GIzYqRllGZ29GVkZnb0ZfcUZnb0ZmckY5RmpuLUYjNipGZ3BGZ29GVkZnb0ZdcEZnb0Zpc0Y5RmpuLUYjNiZGVkZnby1GVDYlRmJwRmRvRmduRjlGam4tRiM2JC1GVDYlRl1wRllGZ25GOUZqbi1GIzYmRl10RmdvRmJwRjlGam4tRiM2KEZncEZnb0Zcc0Znb0ZocUY5RmpuLUYjNihGZ3BGZ29GXnJGZ29GZnJGOUZqbi1GIzYoRmdwRmdvRl9xRmdvRmlzRjlGam4tRiM2JkZdcEZnb0ZpdEY5RmpuLUYjNiQtRlQ2JUZicEZZRmduRjlGOS8lK2ZvcmVncm91bmRHUShbMCwwLDBdRidGOQ==">LFoqJEkiQkc2IiIiJyIiIiomRiQiIiZJIkdHRiVGJ0YnKiZGJEYpSSJSR0YlRidGJyomRiQiIiVGKiIiIyIiJCooRiRGLkYqRidGLEYnRjAqJkYkRi5GLEYvRjAqJkYkRjBGKkYwRjAqKEYkRjBGKkYvRixGJ0YmKihGJEYwRipGJ0YsRi9GJiomRiRGMEYsRjBGMComRiRGL0YqRi5GMCooRiRGL0YqRjBGLEYnRiYqKEYkRi9GKkYvRixGLyIjNiooRiRGL0YqRidGLEYwRiYqJkYkRi9GLEYuRjAqJkYkRidGKkYpRicqKEYkRidGKkYuRixGJ0YwKihGJEYnRipGMEYsRi9GJiooRiRGJ0YqRi9GLEYwRiYqKEYkRidGKkYnRixGLkYwKiZGJEYnRixGKUYnKiRGKkYmRicqJkYqRilGLEYnRicqJkYqRi5GLEYvRjAqJkYqRjBGLEYwRjAqJkYqRi9GLEYuRjAqJkYqRidGLEYpRicqJEYsRiZGJw==</Equation></Text-field>
+</Output>
+</Group>
+<Group labelreference="L9" drawlabel="true">
+<Input>
+<Text-field prompt="&gt; " style="Maple Input" layout="Normal">read &quot;cpinv.mpl&quot;;</Text-field>
+</Input>
+</Group>
+<Group labelreference="L10" drawlabel="true">
+<Input>
+<Text-field prompt="&gt; " style="Maple Input" layout="Normal">cpinv(pinv, B^2*G*R^3);</Text-field>
+</Input>
+<Output>
+<Text-field style="2D Output" layout="Maple Output"><Equation executable="false" style="2D Output">IiIn</Equation></Text-field>
+</Output>
+</Group>
+<Group labelreference="L11" drawlabel="true">
+<Input>
+<Text-field prompt="&gt; " style="Maple Input" layout="Normal">f(seq(4, i = 1..6));</Text-field>
+</Input>
+<Output>
+<Text-field style="2D Output" layout="Maple Output"><Equation executable="false" style="2D Output">IiRJJQ==</Equation></Text-field>
+</Output>
+</Group>
+<Group labelreference="L12" drawlabel="true">
+<Input>
+<Text-field prompt="&gt; " style="Maple Input" layout="Normal">pinv := simplify(f(seq(B^i+G^i+R^i+W^i, i = 1..6)));</Text-field>
+</Input>
+<Output>
+<Text-field style="2D Output" layout="Maple Output"><Equation executable="false" style="2D Output" display="LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYnLUkjbWlHRiQ2JVElcGludkYnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JI21vR0YkNi1RIzo9RicvRjNRJ25vcm1hbEYnLyUmZmVuY2VHUSZmYWxzZUYnLyUqc2VwYXJhdG9yR0Y9LyUpc3RyZXRjaHlHRj0vJSpzeW1tZXRyaWNHRj0vJShsYXJnZW9wR0Y9LyUubW92YWJsZWxpbWl0c0dGPS8lJ2FjY2VudEdGPS8lJ2xzcGFjZUdRLDAuMjc3Nzc3OGVtRicvJSdyc3BhY2VHRkwtRiM2ZHUtRiM2JC1JJW1zdXBHRiQ2JS1GLDYlUSJCRidGL0YyLUkjbW5HRiQ2JFEiNkYnRjkvJTFzdXBlcnNjcmlwdHNoaWZ0R1EiMEYnRjktRjY2LVEiK0YnRjlGO0Y+RkBGQkZERkZGSC9GS1EsMC4yMjIyMjIyZW1GJy9GTkZeby1GIzYmLUZUNiVGVi1GWjYkUSI1RidGOUZnbi1GNjYtUTEmSW52aXNpYmxlVGltZXM7RidGOUY7Rj5GQEZCRkRGRkZIL0ZLUSYwLjBlbUYnL0ZORltwLUYsNiVRIkdGJ0YvRjJGOUZqbi1GIzYmRmJvRmdvLUYsNiVRIlJGJ0YvRjJGOUZqbi1GIzYmRmJvRmdvLUYsNiVRIldGJ0YvRjJGOUZqbi1GIzYoLUZaNiRRIjNGJ0Y5RmdvLUZUNiVGVi1GWjYkUSI0RidGOUZnbkZnby1GVDYlRl1wLUZaNiRRIjJGJ0Y5RmduRjlGam4tRiM2KkZccUZnb0ZfcUZnb0ZdcEZnb0ZicEY5RmpuLUYjNipGXHFGZ29GX3FGZ29GXXBGZ29GZ3BGOUZqbi1GIzYoRlxxRmdvRl9xRmdvLUZUNiVGYnBGZnFGZ25GOUZqbi1GIzYqRlxxRmdvRl9xRmdvRmJwRmdvRmdwRjlGam4tRiM2KEZccUZnb0ZfcUZnby1GVDYlRmdwRmZxRmduRjlGam4tRiM2KEZccUZnby1GVDYlRlZGXHFGZ25GZ28tRlQ2JUZdcEZccUZnbkY5RmpuLUYjNipGWUZnb0ZpckZnb0ZkcUZnb0ZicEY5RmpuLUYjNipGWUZnb0ZpckZnb0ZkcUZnb0ZncEY5RmpuLUYjNipGWUZnb0ZpckZnb0ZdcEZnb0ZfckY5RmpuLUYjNiwtRlo2JFEjMTBGJ0Y5RmdvRmlyRmdvRl1wRmdvRmJwRmdvRmdwRjlGam4tRiM2KkZZRmdvRmlyRmdvRl1wRmdvRmVyRjlGam4tRiM2KEZccUZnb0ZpckZnby1GVDYlRmJwRlxxRmduRjlGam4tRiM2KkZZRmdvRmlyRmdvRl9yRmdvRmdwRjlGam4tRiM2KkZZRmdvRmlyRmdvRmJwRmdvRmVyRjlGam4tRiM2KEZccUZnb0ZpckZnby1GVDYlRmdwRlxxRmduRjlGam4tRiM2KEZccUZnby1GVDYlRlZGZnFGZ25GZ28tRlQ2JUZdcEZhcUZnbkY5RmpuLUYjNipGWUZnb0ZodEZnb0Zbc0Znb0ZicEY5RmpuLUYjNipGWUZnb0ZodEZnb0Zbc0Znb0ZncEY5RmpuLUYjNiotRlo2JFEjMTFGJ0Y5RmdvRmh0RmdvRmRxRmdvRl9yRjlGam4tRiM2LC1GWjYkUSMxNkYnRjlGZ29GaHRGZ29GZHFGZ29GYnBGZ29GZ3BGOUZqbi1GIzYqRmJ1RmdvRmh0RmdvRmRxRmdvRmVyRjlGam4tRiM2KkZZRmdvRmh0RmdvRl1wRmdvRlx0RjlGam4tRiM2LEZndUZnb0ZodEZnb0ZdcEZnb0ZfckZnb0ZncEY5RmpuLUYjNixGZ3VGZ29GaHRGZ29GXXBGZ29GYnBGZ29GZXJGOUZqbi1GIzYqRllGZ29GaHRGZ29GXXBGZ29GZHRGOUZqbi1GIzYoRlxxRmdvRmh0RmdvLUZUNiVGYnBGYXFGZ25GOUZqbi1GIzYqRllGZ29GaHRGZ29GXHRGZ29GZ3BGOUZqbi1GIzYqRmJ1RmdvRmh0RmdvRl9yRmdvRmVyRjlGam4tRiM2KkZZRmdvRmh0RmdvRmJwRmdvRmR0RjlGam4tRiM2KEZccUZnb0ZodEZnby1GVDYlRmdwRmFxRmduRjlGam4tRiM2JkZWRmdvLUZUNiVGXXBGZG9GZ25GOUZqbi1GIzYqRlxxRmdvRlZGZ29GanRGZ29GYnBGOUZqbi1GIzYqRlxxRmdvRlZGZ29GanRGZ29GZ3BGOUZqbi1GIzYqRllGZ29GVkZnb0Zbc0Znb0ZfckY5RmpuLUYjNixGZXNGZ29GVkZnb0Zbc0Znb0ZicEZnb0ZncEY5RmpuLUYjNipGWUZnb0ZWRmdvRltzRmdvRmVyRjlGam4tRiM2KkZZRmdvRlZGZ29GZHFGZ29GXHRGOUZqbi1GIzYsRmd1RmdvRlZGZ29GZHFGZ29GX3JGZ29GZ3BGOUZqbi1GIzYsRmd1RmdvRlZGZ29GZHFGZ29GYnBGZ29GZXJGOUZqbi1GIzYqRllGZ29GVkZnb0ZkcUZnb0ZkdEY5RmpuLUYjNipGXHFGZ29GVkZnb0ZdcEZnb0ZmdkY5RmpuLUYjNixGZXNGZ29GVkZnb0ZdcEZnb0ZcdEZnb0ZncEY5RmpuLUYjNixGZ3VGZ29GVkZnb0ZdcEZnb0ZfckZnb0ZlckY5RmpuLUYjNixGZXNGZ29GVkZnb0ZdcEZnb0ZicEZnb0ZkdEY5RmpuLUYjNipGXHFGZ29GVkZnb0ZdcEZnb0Zgd0Y5RmpuLUYjNiZGVkZnby1GVDYlRmJwRmRvRmduRjlGam4tRiM2KkZccUZnb0ZWRmdvRmZ2RmdvRmdwRjlGam4tRiM2KkZZRmdvRlZGZ29GXHRGZ29GZXJGOUZqbi1GIzYqRllGZ29GVkZnb0ZfckZnb0ZkdEY5RmpuLUYjNipGXHFGZ29GVkZnb0ZicEZnb0Zgd0Y5RmpuLUYjNiZGVkZnby1GVDYlRmdwRmRvRmduRjlGam4tRiM2JC1GVDYlRl1wRllGZ25GOUZqbi1GIzYmRmR3RmdvRmJwRjlGam4tRiM2JkZkd0Znb0ZncEY5RmpuLUYjNihGXHFGZ29GanRGZ29GX3JGOUZqbi1GIzYqRlxxRmdvRmp0RmdvRmJwRmdvRmdwRjlGam4tRiM2KEZccUZnb0ZqdEZnb0ZlckY5RmpuLUYjNihGXHFGZ29GW3NGZ29GXHRGOUZqbi1GIzYqRllGZ29GW3NGZ29GX3JGZ29GZ3BGOUZqbi1GIzYqRllGZ29GW3NGZ29GYnBGZ29GZXJGOUZqbi1GIzYoRlxxRmdvRltzRmdvRmR0RjlGam4tRiM2KEZccUZnb0ZkcUZnb0ZmdkY5RmpuLUYjNipGWUZnb0ZkcUZnb0ZcdEZnb0ZncEY5RmpuLUYjNipGYnVGZ29GZHFGZ29GX3JGZ29GZXJGOUZqbi1GIzYqRllGZ29GZHFGZ29GYnBGZ29GZHRGOUZqbi1GIzYoRlxxRmdvRmRxRmdvRmB3RjlGam4tRiM2JkZdcEZnb0ZkeUY5RmpuLUYjNipGXHFGZ29GXXBGZ29GZnZGZ29GZ3BGOUZqbi1GIzYqRllGZ29GXXBGZ29GXHRGZ29GZXJGOUZqbi1GIzYqRllGZ29GXXBGZ29GX3JGZ29GZHRGOUZqbi1GIzYqRlxxRmdvRl1wRmdvRmJwRmdvRmB3RjlGam4tRiM2JkZdcEZnb0ZgekY5RmpuLUYjNiQtRlQ2JUZicEZZRmduRjlGam4tRiM2JkZkeUZnb0ZncEY5RmpuLUYjNihGXHFGZ29GZnZGZ29GZXJGOUZqbi1GIzYoRlxxRmdvRlx0RmdvRmR0RjlGam4tRiM2KEZccUZnb0ZfckZnb0Zgd0Y5RmpuLUYjNiZGYnBGZ29GYHpGOUZqbi1GIzYkLUZUNiVGZ3BGWUZnbkY5RjkvJStmb3JlZ3JvdW5kR1EoWzAsMCwwXUYnRjk=">LGR1KiRJIkJHNiIiIiciIiIqJkYkIiImSSJHR0YlRidGJyomRiRGKUkiUkdGJUYnRicqJkYkRilJIldHRiVGJ0YnKiZGJCIiJUYqIiIjIiIkKihGJEYwRipGJ0YsRidGMiooRiRGMEYqRidGLkYnRjIqJkYkRjBGLEYxRjIqKEYkRjBGLEYnRi5GJ0YyKiZGJEYwRi5GMUYyKiZGJEYyRipGMkYyKihGJEYyRipGMUYsRidGJiooRiRGMkYqRjFGLkYnRiYqKEYkRjJGKkYnRixGMUYmKipGJEYyRipGJ0YsRidGLkYnIiM1KihGJEYyRipGJ0YuRjFGJiomRiRGMkYsRjJGMiooRiRGMkYsRjFGLkYnRiYqKEYkRjJGLEYnRi5GMUYmKiZGJEYyRi5GMkYyKiZGJEYxRipGMEYyKihGJEYxRipGMkYsRidGJiooRiRGMUYqRjJGLkYnRiYqKEYkRjFGKkYxRixGMSIjNioqRiRGMUYqRjFGLEYnRi5GJyIjOyooRiRGMUYqRjFGLkYxRkcqKEYkRjFGKkYnRixGMkYmKipGJEYxRipGJ0YsRjFGLkYnRkkqKkYkRjFGKkYnRixGJ0YuRjFGSSooRiRGMUYqRidGLkYyRiYqJkYkRjFGLEYwRjIqKEYkRjFGLEYyRi5GJ0YmKihGJEYxRixGMUYuRjFGRyooRiRGMUYsRidGLkYyRiYqJkYkRjFGLkYwRjIqJkYkRidGKkYpRicqKEYkRidGKkYwRixGJ0YyKihGJEYnRipGMEYuRidGMiooRiRGJ0YqRjJGLEYxRiYqKkYkRidGKkYyRixGJ0YuRidGPSooRiRGJ0YqRjJGLkYxRiYqKEYkRidGKkYxRixGMkYmKipGJEYnRipGMUYsRjFGLkYnRkkqKkYkRidGKkYxRixGJ0YuRjFGSSooRiRGJ0YqRjFGLkYyRiYqKEYkRidGKkYnRixGMEYyKipGJEYnRipGJ0YsRjJGLkYnRj0qKkYkRidGKkYnRixGMUYuRjFGSSoqRiRGJ0YqRidGLEYnRi5GMkY9KihGJEYnRipGJ0YuRjBGMiomRiRGJ0YsRilGJyooRiRGJ0YsRjBGLkYnRjIqKEYkRidGLEYyRi5GMUYmKihGJEYnRixGMUYuRjJGJiooRiRGJ0YsRidGLkYwRjIqJkYkRidGLkYpRicqJEYqRiZGJyomRipGKUYsRidGJyomRipGKUYuRidGJyomRipGMEYsRjFGMiooRipGMEYsRidGLkYnRjIqJkYqRjBGLkYxRjIqJkYqRjJGLEYyRjIqKEYqRjJGLEYxRi5GJ0YmKihGKkYyRixGJ0YuRjFGJiomRipGMkYuRjJGMiomRipGMUYsRjBGMiooRipGMUYsRjJGLkYnRiYqKEYqRjFGLEYxRi5GMUZHKihGKkYxRixGJ0YuRjJGJiomRipGMUYuRjBGMiomRipGJ0YsRilGJyooRipGJ0YsRjBGLkYnRjIqKEYqRidGLEYyRi5GMUYmKihGKkYnRixGMUYuRjJGJiooRipGJ0YsRidGLkYwRjIqJkYqRidGLkYpRicqJEYsRiZGJyomRixGKUYuRidGJyomRixGMEYuRjFGMiomRixGMkYuRjJGMiomRixGMUYuRjBGMiomRixGJ0YuRilGJyokRi5GJkYn</Equation></Text-field>
+</Output>
+</Group>
+<Group labelreference="L13" drawlabel="true">
+<Input>
+<Text-field prompt="&gt; " style="Maple Input" layout="Normal">cpinv(pinv, B^2*G*R*W^2);</Text-field>
+</Input>
+<Output>
+<Text-field style="2D Output" layout="Maple Output"><Equation executable="false" style="2D Output">IiM7</Equation></Text-field>
+</Output>
+</Group>
+<Group labelreference="L14" drawlabel="true">
+<Input>
+<Text-field prompt="&gt; " style="Maple Input" layout="Normal">read &quot;cicn.mpl&quot;;</Text-field>
+</Input>
+</Group>
+<Group labelreference="L15" drawlabel="true">
+<Input>
+<Text-field prompt="&gt; " style="Maple Input" layout="Normal">f := cicn(6, x);</Text-field>
+</Input>
+<Output>
+<Text-field style="2D Output" layout="Maple Output"><Equation executable="false" style="2D Output" display="LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYnLUkjbWlHRiQ2JVEiZkYnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JI21vR0YkNi1RIzo9RicvRjNRJ25vcm1hbEYnLyUmZmVuY2VHUSZmYWxzZUYnLyUqc2VwYXJhdG9yR0Y9LyUpc3RyZXRjaHlHRj0vJSpzeW1tZXRyaWNHRj0vJShsYXJnZW9wR0Y9LyUubW92YWJsZWxpbWl0c0dGPS8lJ2FjY2VudEdGPS8lJ2xzcGFjZUdRLDAuMjc3Nzc3OGVtRicvJSdyc3BhY2VHRkwtRiM2Ki1GIzYnLUkmbWZyYWNHRiQ2KC1JI21uR0YkNiRRIjFGJ0Y5LUZXNiRRIjZGJ0Y5LyUubGluZXRoaWNrbmVzc0dGWS8lK2Rlbm9tYWxpZ25HUSdjZW50ZXJGJy8lKW51bWFsaWduR0Zbby8lKWJldmVsbGVkR0Y9LUY2Ni1RMSZJbnZpc2libGVUaW1lcztGJ0Y5RjtGPkZARkJGREZGRkgvRktRJjAuMGVtRicvRk5GZG8tRiM2JC1JKG1zdWJzdXBHRiQ2Jy1GLDYlUSJ4RidGL0YyLUYjNiVGVi8lK2ZvcmVncm91bmRHUShbMCwwLDBdRidGOUZaLyUxc3VwZXJzY3JpcHRzaGlmdEdRIjBGJy8lL3N1YnNjcmlwdHNoaWZ0R0ZlcEY5RmBwRjktRjY2LVEiK0YnRjlGO0Y+RkBGQkZERkZGSC9GS1EsMC4yMjIyMjIyZW1GJy9GTkZccS1GIzYnRlNGYG8tRiM2JC1GaW82J0ZbcC1GIzYlLUZXNiRRIjJGJ0Y5RmBwRjktRlc2JFEiM0YnRjlGY3BGZnBGOUZgcEY5RmhwLUYjNictRlQ2KEZWRmlxRmduRmluRlxvRl5vRmBvLUYjNiQtRmlvNidGW3AtRiM2JUZpcUZgcEY5RmZxRmNwRmZwRjlGYHBGOUZocC1GIzYnRl5yRmBvLUYjNiQtSSVtc3ViR0YkNiVGW3AtRiM2JUZaRmBwRjlGZnBGOUZgcEY5RjlGYHBGOQ==">LCoqJCZJInhHNiI2IyIiIiIiJyNGKEYpKiQmRiU2IyIiIyIiJEYqKiQmRiU2I0YvRi4jRihGLyZGJTYjRilGMw==</Equation></Text-field>
+</Output>
+</Group>
+<Group labelreference="L16" drawlabel="true">
+<Input>
+<Text-field prompt="&gt; " style="Maple Input" layout="Normal"></Text-field>
+</Input>
+</Group>
+</Worksheet>
